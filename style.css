@@ -1,0 +1,208 @@
+:root{
+    --bg:#f5f5f5;
+    --text:#222;
+    --card:#fff;
+    --accent:#ff9800;
+}
+
+[data-theme="dark"]{
+    --bg:#121212;
+    --text:#fff;
+    --card:#1e1e1e;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:black;
+    color:white;
+    position:sticky;
+    top:0;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+#theme-toggle{
+    padding:10px;
+    cursor:pointer;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    padding:40px;
+}
+
+.hero-text h1{
+    font-size:55px;
+}
+
+.hero-text span{
+    color:var(--accent);
+}
+
+.hero-text p{
+    margin:20px 0;
+    max-width:500px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.hero-image img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid var(--accent);
+}
+
+button,
+.btn{
+    padding:12px 24px;
+    border:none;
+    background:var(--accent);
+    color:white;
+    border-radius:25px;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+.section{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:40px;
+}
+
+.grid{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    justify-content:center;
+}
+
+.card{
+    width:300px;
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.card i{
+    font-size:50px;
+    color:var(--accent);
+    margin-bottom:15px;
+    text-align: center;
+}
+
+.contact-form{
+    width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.social{
+    margin:15px;
+}
+
+.social a{
+    color:white;
+    font-size:25px;
+    margin:10px;
+}
+
+@media(max-width:768px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:38px;
+    }
+
+    .contact-form{
+        width:100%;
+    }
+
+    nav ul{
+        display:none;
+    }
+}
+button {
+ padding: 12px 24px;
+ border: none;
+ background: var(--accent);
+ color: white;
+}
+#about .card{
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+#education .card,
+#resume .card{
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
